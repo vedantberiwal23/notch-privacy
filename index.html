@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Notch</title>
+  <meta name="description" content="Privacy policy for Notch, an on-device notification-digest app. No internet, no cloud, no tracking." />
+  <style>
+    :root {
+      --green: #1B5E20;
+      --ink: #1A1C19;
+      --muted: #5F6B5A;
+      --bg: #FAFAFA;
+      --card: #FFFFFF;
+      --line: #E4E8E0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+    header {
+      display: flex; align-items: center; gap: 14px;
+      padding-bottom: 20px; margin-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+    }
+    .mark {
+      width: 48px; height: 48px; border-radius: 14px;
+      background: var(--green); color: #fff;
+      display: grid; place-items: center;
+      font-weight: 700; font-size: 26px; flex: 0 0 auto;
+    }
+    header h1 { margin: 0; font-size: 22px; }
+    header .tag { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+    .updated { color: var(--muted); font-size: 13px; margin: 18px 0 24px; }
+    h2 { font-size: 17px; color: var(--green); margin: 30px 0 8px; }
+    p { margin: 10px 0; }
+    ul { margin: 10px 0; padding-left: 22px; }
+    li { margin: 6px 0; }
+    code {
+      background: #EEF3EC; color: var(--green);
+      padding: 1px 6px; border-radius: 6px; font-size: 0.9em;
+    }
+    a { color: var(--green); }
+    .card {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 14px; padding: 4px 22px 18px; margin-top: 20px;
+    }
+    footer { color: var(--muted); font-size: 13px; margin-top: 40px; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="mark">N</div>
+      <div>
+        <h1>Notch — Privacy Policy</h1>
+        <p class="tag">Your day. Ranked. — entirely on your device.</p>
+      </div>
+    </header>
+
+    <p class="updated">Last updated: 6 June 2026</p>
+
+    <p>Notch ("the app") is a notification-digest app that runs entirely on your
+    device. This policy explains what the app accesses and what it does — and
+    does not — do with it.</p>
+
+    <div class="card">
+      <h2>The short version</h2>
+      <ul>
+        <li>Notch reads your notifications <strong>only on your device</strong> to build a daily, ranked digest.</li>
+        <li>It has <strong>no internet access</strong> and requests <strong>no internet permission</strong>.</li>
+        <li>It <strong>never</strong> transmits, uploads, sells, or shares your data with anyone.</li>
+        <li>All data stays in the app's private on-device storage and is deleted when you uninstall the app or use the in-app "Clear all data" option.</li>
+      </ul>
+    </div>
+
+    <h2>What Notch accesses</h2>
+    <p><strong>Notification content.</strong> Using Android's Notification Listener
+    service (which you explicitly enable), Notch reads the app name, title, text,
+    and timestamp of notifications you receive. This is used solely to log and
+    rank them into your daily digest. Notch is a read-only observer — it never
+    blocks, dismisses, modifies, or delays your notifications.</p>
+    <p><strong>Installed-app information.</strong> Notch records the package name of
+    the app that posted each notification so it can group and rank notifications
+    by app. It does not enumerate or upload a list of your installed apps.</p>
+
+    <h2>What Notch stores</h2>
+    <p>A local database on your device containing the logged notifications, your
+    per-app priority settings, and your keyword list. By default, notifications
+    older than 7 days are deleted automatically. You can delete data at any time
+    from <strong>Settings → Cleanup</strong>, or remove everything by uninstalling
+    the app.</p>
+
+    <h2>What Notch does NOT do</h2>
+    <ul>
+      <li>No internet connection, analytics, advertising, or tracking SDKs.</li>
+      <li>No user accounts, sign-in, or cloud sync.</li>
+      <li>No sharing or sale of data to third parties.</li>
+    </ul>
+
+    <h2>Permissions used</h2>
+    <ul>
+      <li><strong>Notification access</strong> (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>) — to read notifications for the digest.</li>
+      <li><strong>Post notifications</strong> (<code>POST_NOTIFICATIONS</code>) — to show your daily digest reminder.</li>
+      <li><strong>Run at startup</strong> (<code>RECEIVE_BOOT_COMPLETED</code>) — to re-arm the daily digest schedule after a reboot.</li>
+    </ul>
+
+    <h2>Children's privacy</h2>
+    <p>Notch is not directed at children under 13 and collects no personal
+    information for any user.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the updated version will be published at the same
+    URL with a new "Last updated" date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy:
+    <a href="mailto:vedantberiwal23@gmail.com">vedantberiwal23@gmail.com</a></p>
+
+    <footer>Notch — on-device notification digest. No cloud. No tracking.</footer>
+  </div>
+</body>
+</html>
